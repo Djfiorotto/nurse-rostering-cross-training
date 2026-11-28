@@ -1,6 +1,10 @@
 # Mathematical Formulations for Cross-Training Flexibility and Chaining in Nurse Workforce Allocation
 
-This repository contains the dataset (problem instances) and the mathematical optimization codes to reproduce the computational experiments presented in the paper. 
+This repository provides the problem instances and Python optimization code associated with the computational study presented in the paper "Mathematical Formulations for Cross-Training Flexibility and Chaining in Nurse Workforce Allocation."
+
+The study investigates alternative workforce flexibility configurations for mid-term nurse scheduling under uncertain demand. In particular, it considers Standard Chain, Best Chain, and Flexibility as a Decision Variable (FDM) configurations, as well as the Full Flexibility benchmark.
+
+
 
 The framework is implemented in Python using the **IBM ILOG CPLEX Optimization Studio** (via `docplex`) to solve mid-term nurse scheduling problems under demand uncertainty and staff flexibility policies.
 
